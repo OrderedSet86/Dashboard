@@ -12,28 +12,28 @@ navigation:
 
 # Layouts
 
-You have three HUDs, not just one. Each of them is called a **layout**, and you can switch between them while you play.
+You have three HUDs, called **layouts**, and you can switch between them while you play.
 
-For example, use one for your base, one for fighting, and an empty one.
+For example, use one layout for your base, one layout for fighting, and an empty layout.
 
-## Switch
+## Switching layouts
 
-Bind **Next HUD Layout** in **Options > Controls**, under **Dashboard**. It has no key by default. Then press it in game
-to go to the next layout.
+Bind **Next HUD Layout** in **Options > Controls**, under **Dashboard**. The action isn't bound to a key by default.
+Press your key in game to go to the next layout.
 
 Your key right now: <Color color="#FFAA00"><KeyBind id="key.dashboard.next_layout" /></Color>
 
-## Edit
+## Editing a layout
 
-The editor always changes the layout you are on. So switch first, then open the editor. Not sure which one you are on?
-Move your mouse over the **?** in the editor menu.
+In the editor, you change the layout you are on, so switch first, then open the editor. To see which layout you are on,
+move your mouse over the **?** in the editor menu.
 
-## What each layout remembers
+## Separate and shared settings
 
 <table width="340" widths="170,170" cellpadding="4">
   <tr>
-    <th>Each layout has its own</th>
-    <th>Shared by all three</th>
+    <th>Separate for each layout</th>
+    <th>Shared by the three layouts</th>
   </tr>
   <tr>
     <td>Positions and sizes</td>

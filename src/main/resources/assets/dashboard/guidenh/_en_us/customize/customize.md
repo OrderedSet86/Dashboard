@@ -12,15 +12,15 @@ navigation:
 
 # Customize
 
-The editor changes where things are, **Customize** changes how they look. Open the HUD editor and click **Customize** in
-the menu.
+In the editor, you change where things are. In **Customize**, you change how they look. Open the HUD editor and click
+**Customize** in the menu.
 
-## How it works
+## Controls
 
-Every topic has its own section. They all start folded: <Color color="#FFAA00">click</Color> a title to open it, click it
-again to fold it.
+Each topic has a section. The sections start folded. <Color color="#FFAA00">Click</Color> a title to open the
+section, and click the title again to fold the section.
 
-Many buttons go through a list of choices, one per click:
+Many buttons have a list of choices:
 
 <table width="340" widths="120,220" cellpadding="4">
   <tr>
@@ -37,14 +37,13 @@ Many buttons go through a list of choices, one per click:
   </tr>
   <tr>
     <td><Color color="#FFAA00">Ctrl + click</Color></td>
-    <td>Go back to the normal look, for bars and the crosshair</td>
+    <td>Go back to the normal choice, for bars, the crosshair, and the hotbar</td>
   </tr>
 </table>
 
-Changes are saved by themselves. Don't like what you did? Most sections have a **Reset** button at the end, which only
-resets that section.
+Changes are saved automatically. Most sections have a **Reset** button at the end, to reset only that section.
 
-## The sections
+## Sections
 
 <table width="340" widths="110,230" cellpadding="4">
   <tr>
@@ -53,11 +52,11 @@ resets that section.
   </tr>
   <tr>
     <td>Bars</td>
-    <td>Themes and numbers for health, food, armor and the other bars</td>
+    <td>Themes and numbers for health, food, armor, and the other bars</td>
   </tr>
   <tr>
     <td>Crosshair</td>
-    <td>Its shape and size</td>
+    <td>The shape and size</td>
   </tr>
   <tr>
     <td>Hotbar</td>
@@ -69,7 +68,7 @@ resets that section.
   </tr>
   <tr>
     <td>Screen Overlays</td>
-    <td>The pumpkin, fire, water and other things that cover your screen</td>
+    <td>The pumpkin, fire, water, and other things that cover your screen</td>
   </tr>
   <tr>
     <td>Rendering</td>
@@ -89,9 +88,9 @@ resets that section.
   </tr>
 </table>
 
-You find **Armor** and **Placement** on pages of their own: [Armor](/extra_elements/armor.md) and
+**Armor** and **Placement** are on the pages [Armor](/extra_elements/armor.md) and
 [Avoid Overlap](/hud_editor/avoid_overlap.md).
 
-## Learn more
+## Pages
 
 <SubPages />

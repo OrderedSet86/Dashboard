@@ -17,11 +17,13 @@ navigation:
 
 # Screen Effects and More
 
-Turn down the things that cover or shake your screen, hide an item in your hand, and clean up the scoreboard.
+Turn down the things that cover or shake your screen, hide an item in your hand, and hide the red numbers of the
+scoreboard.
 
 ## Screen Overlays
 
-Open **Customize**, then **Screen Overlays**. Everything starts at 100%, which is normal Minecraft. At 0% it is gone.
+Open **Customize**, then **Screen Overlays**. Each slider starts at 100%, which is normal Minecraft.
+Set a slider to 0% to remove the effect. When **Fire Height** is 0%, the flames are at their lowest.
 
 <table width="340" widths="130,210" cellpadding="4">
   <tr>
@@ -50,7 +52,7 @@ Open **Customize**, then **Screen Overlays**. Everything starts at 100%, which i
   </tr>
   <tr>
     <td>Sleep Fade Strength</td>
-    <td>How dark it gets when you fall asleep</td>
+    <td>How dark the screen gets when you fall asleep</td>
   </tr>
   <tr>
     <td>Hurt Shake</td>
@@ -66,25 +68,25 @@ Open **Customize**, then **Screen Overlays**. Everything starts at 100%, which i
   </tr>
 </table>
 
-The small **Preview** button next to a slider shows the overlay on your screen, so you don't have to set yourself on fire
-to test it. Click it again to turn it off.
+Click the small **Preview** button next to a slider to see the overlay on your screen, and click the button again to
+turn the preview off. **Hurt Shake** and **Nausea Wobble** don't have a **Preview** button.
 
-## Hide an item in your hand
+## Hiding an item in your hand
 
-Some items are big and block your view. You can hide them, so it looks like your hand is empty. They still work, and
-only your own first person view changes.
+Some items are big and block your view. When you hide an item, your hand looks empty. The item still works, and only
+your first person view changes.
 
 1. Hold the item, then open **Customize** and **Rendering**.
-2. <Color color="#FFAA00">Click</Color> the small button right after the text box. It fills in the item you hold.
+2. <Color color="#FFAA00">Click</Color> the small button right after the text box to fill in the item in your hand.
 3. <Color color="#FFAA00">Click</Color> **Add**.
 
-To see the item again, click the remove button next to it in the list.
+To see the item again, click the remove button next to the item in the list.
 
 > [!TIP]
-> You can also type an item yourself. `minecraft:wool` hides wool in every color, `minecraft:wool:14` only hides red
-> wool.
+> You can also type the id of an item. Type `minecraft:wool` to hide wool in all colors, or `minecraft:wool:14` to hide
+> only red wool.
 
 ## Scoreboard numbers
 
-Some servers show a scoreboard at the side of your screen, with a red number after each line. Open **Customize**, then
-**Scoreboard**, and set **Numbers** to **Hidden** to remove them. The scoreboard gets a bit smaller too.
+Some servers have a scoreboard with red numbers at the side of your screen. To hide the numbers, open **Customize**,
+then **Scoreboard**, and set **Numbers** to **Hidden**. The scoreboard gets a bit smaller too.

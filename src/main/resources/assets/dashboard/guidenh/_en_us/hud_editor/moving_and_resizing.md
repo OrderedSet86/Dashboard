@@ -16,45 +16,45 @@ navigation:
 
 # Moving and Resizing
 
-For everything on this page, move your mouse over an element first.
+Move your mouse over an element first, then use the controls on this page.
 
-The keys shown here are your current ones. Change them in **Options > Controls**, under **Dashboard Editor**.
+The keys on this page are your keys from **Options > Controls**, under **Dashboard Editor**.
 
-## Move
+## Moving
 
-<Color color="#FFAA00">Drag</Color> the element where you want it. It snaps to the edges and the middle of the screen
-when you get close. Hold <Color color="#FFAA00"><KeyBind id="key.dashboard.free_move_modifier" /></Color> while dragging
-to stop that.
+<Color color="#FFAA00">Drag</Color> the element to a new place. The element snaps to the edges and the middle of the
+screen when you get close. Hold <Color color="#FFAA00"><KeyBind id="key.dashboard.free_move_modifier" /></Color> while
+dragging to stop the snapping.
 
-For the last few pixels, use the <Color color="#FFAA00">arrow keys</Color>. Each press moves it by 1 pixel.
+For the last few pixels, use the <Color color="#FFAA00">arrow keys</Color>. Each press moves the element by 1 pixel.
 
-## Hide
+## Hiding
 
-<Color color="#FFAA00">Right-click</Color> an element to hide it, right-click it again to show it. Hidden elements keep
-their red box in the editor, so you can always get them back.
+<Color color="#FFAA00">Right-click</Color> an element to hide or show the element. A hidden element still has a red
+box in the editor, so you can get the element back.
 
-## Resize
+## Resizing
 
 Hold <Color color="#FFAA00"><KeyBind id="key.dashboard.size_modifier" /></Color> and
 <Color color="#FFAA00">scroll</Color>.
 
-An element can get up to 5 steps bigger or smaller. It changes in whole steps, so it always stays sharp and never gets
-blurry. How small it can get depends on your **GUI Scale** in the video settings.
+You can make an element up to 5 steps bigger or smaller. The size changes in whole steps, so the element stays sharp.
+The smallest size depends on your **GUI Scale** in the video settings.
 
 ## See-through background
 
 Hold <Color color="#FFAA00"><KeyBind id="key.dashboard.opacity_modifier" /></Color> and
-<Color color="#FFAA00">scroll</Color>. This only works for elements with a background of their own, like the Inventory
-element.
+<Color color="#FFAA00">scroll</Color>. Only some elements have a background that you can change, like the
+Inventory element.
 
-## Lock
+## Locking
 
-Happy with an element? Press <Color color="#FFAA00"><KeyBind id="key.dashboard.lock" /></Color> to lock it, so you can't
-change it by accident. Press it again to unlock it.
+Press <Color color="#FFAA00"><KeyBind id="key.dashboard.lock" /></Color> to lock an element, so you can't change the
+element by accident. Press the key again to unlock the element.
 
 A locked element also stays the same when you click **Reset** in the menu.
 
-## Put it back
+## Resetting
 
 <table width="340" widths="140,200" cellpadding="4">
   <tr>
@@ -63,18 +63,18 @@ A locked element also stays the same when you click **Reset** in the menu.
   </tr>
   <tr>
     <td><Color color="#FFAA00"><KeyBind id="key.dashboard.reset" /></Color></td>
-    <td>Its position</td>
+    <td>The position, the attachment, and the Avoid Overlap setup</td>
   </tr>
   <tr>
     <td><Color color="#FFAA00"><KeyBind id="key.dashboard.size_modifier" /> + <KeyBind id="key.dashboard.reset" /></Color></td>
-    <td>Its size</td>
+    <td>The size</td>
   </tr>
   <tr>
     <td><Color color="#FFAA00"><KeyBind id="key.dashboard.opacity_modifier" /> + <KeyBind id="key.dashboard.reset" /></Color></td>
-    <td>Its see-through background</td>
+    <td>The see-through background</td>
   </tr>
 </table>
 
 > [!NOTE]
-> Some mods have their own setting for where their element goes. Once you move it here, that setting is ignored until you
-> reset the position.
+> Some mods have a setting for the position of their element. Once you move the element here, that setting is ignored
+> until you reset the position.

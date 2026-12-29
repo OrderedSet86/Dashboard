@@ -13,43 +13,47 @@ navigation:
 
 # Avoid Overlap
 
-Elements can make room for each other. When two of them would cover each other, one moves aside. It moves back once the
-other is gone.
+Elements can make room for each other. When two elements would cover each other, one element moves aside, and moves back
+once the other element is gone.
 
 For example, Waila's box at the top of the screen can move below the boss bar while a boss is near.
 
-The keys shown here are your current ones. Change them in **Options > Controls**, under **Dashboard Editor**.
+The keys on this page are your keys from **Options > Controls**, under **Dashboard Editor**.
 
-## Turn it on
+## Settings
 
-It is off by default. In the editor, click **Customize** and open **Placement**:
+Avoid Overlap is off by default. In the editor, click **Customize** and open **Placement**:
 
-- **Avoid Overlap:** only elements that are set up for it move, by their mod or by you.
-- **All Elements:** every element can move. The one that shows up last makes room. If both show up together, the smaller
-  one does.
+- **Avoid Overlap:** only the elements that you or their mod set up move aside.
+- **All Elements:** the other elements can move aside too. The element that appears last makes room. If two elements
+  appear together, the smaller element makes room. **Avoid Overlap** has to be on too.
 
-With **All Elements**, Minecraft's own elements stay where they are, and the others move around them.
+When **All Elements** is on, Minecraft's elements and attached elements still don't move aside, unless you or
+their mod set them up.
 
-## Set it up yourself
+## Setting up an element
 
 1. Move your mouse over the element that should move aside.
 2. Press <Color color="#FFAA00"><KeyBind id="key.dashboard.avoid" /></Color>.
-3. <Color color="#FFAA00">Click</Color> the element it should make room for.
+3. <Color color="#FFAA00">Click</Color> the element to make room for.
 
-Press <Color color="#FFAA00"><KeyBind id="key.dashboard.avoid" /></Color> on it again to stop it.
+To undo this, move your mouse over the element and press
+<Color color="#FFAA00"><KeyBind id="key.dashboard.avoid" /></Color> again.
 
-## Pick a direction
+## Direction
 
-Dashboard picks a free spot by itself. To choose the direction, move your mouse over the element and press
-<Color color="#FFAA00"><KeyBind id="key.dashboard.avoid_direction" /></Color>. Each press goes to the next one: down, up,
-right, left, and back to automatic.
+An element moves to a free spot by itself. To choose the direction for an element that you or the element's mod set up,
+move your mouse over the element and press
+<Color color="#FFAA00"><KeyBind id="key.dashboard.avoid_direction" /></Color>. Each press goes to the next direction:
+down, up, right, left, and back to automatic.
 
-If there is no room on that side, it tries the others.
+If the element doesn't fit on that side, the element moves to another side with room. Some mods allow only
+certain sides.
 
-## See what will happen
+## Preview in the editor
 
-Nothing moves aside while you are in the editor, so you can arrange everything in peace. Hold your mouse over an element
-to see a blue line to the one it makes room for, and a faint outline where it would move.
+Elements don't move aside while you are in the editor. Move your mouse over an element to see a blue line to the element
+to make room for, and a faint outline of the new place.
 
 > [!NOTE]
 > A locked element never moves aside.

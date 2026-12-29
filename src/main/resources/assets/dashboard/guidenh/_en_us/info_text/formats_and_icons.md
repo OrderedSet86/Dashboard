@@ -21,13 +21,13 @@ Change how a value is written, make it clickable, or put a small picture in your
 
 ## Formats
 
-Write a format after the tag, with a `|` in between. You can use more than one:
+Write a `|` and a format after the tag. You can use more than one format:
 
 ```text
 {speed|decimals=1}   {xp_progress|percent|round}
 ```
 
-These are all the formats:
+You can use these formats:
 
 <table width="340" widths="90,130,120" cellpadding="4">
   <tr>
@@ -38,61 +38,61 @@ These are all the formats:
   <tr>
     <td><code>round</code></td>
     <td>Rounds to a whole number</td>
-    <td>12.6 shows 13</td>
+    <td>13 for 12.6</td>
   </tr>
   <tr>
     <td><code>floor</code></td>
     <td>Rounds down</td>
-    <td>12.9 shows 12</td>
+    <td>12 for 12.9</td>
   </tr>
   <tr>
     <td><code>decimals=2</code></td>
-    <td>Always this many decimals, 0 to 10</td>
-    <td>20 shows 20.00</td>
+    <td>This many decimals, 0 to 10</td>
+    <td>20.00 for 20</td>
   </tr>
   <tr>
     <td><code>short</code></td>
     <td>Shortens big numbers</td>
-    <td>12345 shows 12.35K</td>
+    <td>12.35K for 12345</td>
   </tr>
   <tr>
     <td><code>separators</code></td>
     <td>Splits big numbers</td>
-    <td>12345 shows 12,345</td>
+    <td>12,345 for 12345</td>
   </tr>
   <tr>
     <td><code>percent</code></td>
     <td>As a percent</td>
-    <td>0.25 shows 25%</td>
+    <td>25% for 0.25</td>
   </tr>
   <tr>
     <td><code>time</code></td>
     <td>Seconds as a time</td>
-    <td>90 shows 1:30</td>
+    <td>1:30 for 90</td>
   </tr>
   <tr>
     <td><code>roman</code></td>
     <td>As a Roman number</td>
-    <td>2 shows II</td>
+    <td>II for 2</td>
   </tr>
   <tr>
     <td><code>lowercase</code></td>
     <td>In small letters</td>
-    <td>Rain shows rain</td>
+    <td>rain for Rain</td>
   </tr>
   <tr>
     <td><code>uppercase</code></td>
     <td>In capital letters</td>
-    <td>Rain shows RAIN</td>
+    <td>RAIN for Rain</td>
   </tr>
   <tr>
     <td><code>capitalize</code></td>
     <td>Starts with a capital letter</td>
-    <td>rain shows Rain</td>
+    <td>Rain for rain</td>
   </tr>
 </table>
 
-## Click to copy
+## Copying a value
 
 Add `|copy` to a value you want to copy:
 
@@ -100,10 +100,11 @@ Add `|copy` to a value you want to copy:
 {x|copy} {y|copy} {z|copy}
 ```
 
-It looks normal while you play. Open the chat and it gets an underline: <Color color="#FFAA00">click</Color> it to copy
-it, or <Color color="#FFAA00">Shift + click</Color> to copy the whole line.
+While you play, the value looks normal. When you open the chat, the value is underlined.
+<Color color="#FFAA00">Click</Color> the value to copy it, or
+<Color color="#FFAA00">Shift + click</Color> to copy the whole line.
 
-## Click to run a command
+## Running a command
 
 Add `|run=` and a command to make a button:
 
@@ -111,29 +112,29 @@ Add `|run=` and a command to make a button:
 {"Home"|run=/home}
 ```
 
-Open the chat and it gets a green underline. Hold your mouse over it to see the command, and
-<Color color="#FFAA00">click</Color> to run it.
+When you open the chat, the button has a green underline. Move your mouse over the button to see the command, and
+<Color color="#FFAA00">click</Color> to run the command.
 
-It works as if you typed the command yourself, so it only works for commands you are allowed to use.
+The command runs as if you typed it, so you can only run commands that you are allowed to use.
 
 ## Icons
 
-An icon is a small picture in your line. The easiest one is an item, by its id:
+An icon is a small picture in your line. The easiest icon is an item, by id:
 
 ```text
 {icon:clock} {time_24}
 ```
 
-There are more kinds of icons:
+You can use these icons:
 
 <table width="340" widths="150,190" cellpadding="4">
   <tr>
     <th>Write</th>
-    <th>Shows</th>
+    <th>Icon</th>
   </tr>
   <tr>
     <td><code>{icon:minecraft:clock}</code></td>
-    <td>An item. For items from other mods, start with the mod's name.</td>
+    <td>An item. For items from other mods, start with the mod's id.</td>
   </tr>
   <tr>
     <td><code>{icon:wool:14}</code></td>
@@ -149,7 +150,7 @@ There are more kinds of icons:
   </tr>
   <tr>
     <td><code>{icon:helmet}</code></td>
-    <td>The armor you wear, also chestplate, leggings and boots</td>
+    <td>The helmet you wear. Use chestplate, leggings, or boots for the other pieces.</td>
   </tr>
   <tr>
     <td><code>{icon:hotbar_1}</code></td>
@@ -172,4 +173,5 @@ There are more kinds of icons:
 Icons can be buttons too: `{icon:clock|run=/time set day}`.
 
 > [!TIP]
-> Don't know the id of an item? Hold it and show `{held_id}`. For a block, look at it and show `{look_block_id}`.
+> To see the id of the item in your hand, use `{held_id}`. To see the id of the block you look at, use
+> `{look_block_id}`.

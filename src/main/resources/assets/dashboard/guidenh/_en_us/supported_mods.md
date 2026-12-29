@@ -13,10 +13,10 @@ navigation:
 
 # Supported Mods
 
-You can move, resize and hide parts of these mods in the HUD editor. The editor only shows mods you have installed.
+You can move, resize, and hide parts of these mods in the HUD editor. Only installed mods are in the editor.
 
-Don't see a mod in the editor? Click **Mods** in the menu and tick it. Still not there? Update Dashboard and that mod,
-because older versions may not work together yet.
+If you don't see an installed mod in the editor, click **Mods** in the menu and tick the mod. If the mod isn't in the
+list, update Dashboard and that mod.
 
 <table width="340" widths="125,215" cellpadding="4">
   <tr>
@@ -41,11 +41,11 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Bogosorter</td>
-    <td>The pop-up that shows how many of an item you have left</td>
+    <td>The pop-up with how many of an item you have left</td>
   </tr>
   <tr>
     <td>Draconic Evolution</td>
-    <td>Tool and block info, the armor HUD and the magnet icon</td>
+    <td>Tool and block info, the armor HUD, and the magnet icon</td>
   </tr>
   <tr>
     <td>Dynamic Surroundings</td>
@@ -57,7 +57,7 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Et Futurum</td>
-    <td>Subtitles for sounds, when they are turned on in its config</td>
+    <td>Subtitles for sounds, when you turn them on in the config of Et Futurum</td>
   </tr>
   <tr>
     <td>Extra Utilities</td>
@@ -65,7 +65,7 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Galacticraft</td>
-    <td>Oxygen tanks, oxygen warning, launch countdown, lander warning and rocket altitude</td>
+    <td>Oxygen tanks, oxygen warning, launch countdown, lander warning, and rocket altitude</td>
   </tr>
   <tr>
     <td>GalaxySpace</td>
@@ -101,7 +101,7 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>InGame Info XML</td>
-    <td>Each of its text areas</td>
+    <td>Each text area</td>
   </tr>
   <tr>
     <td>JourneyMap</td>
@@ -117,7 +117,7 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Overloaded Armor Bar</td>
-    <td>Its armor bar</td>
+    <td>The armor bar</td>
   </tr>
   <tr>
     <td>Random Things</td>
@@ -125,7 +125,7 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>ServerUtilities</td>
-    <td>Its notifications, which move with the text above the hotbar</td>
+    <td>The notifications, which move with the text above the hotbar</td>
   </tr>
   <tr>
     <td>Tainted Magic</td>
@@ -137,15 +137,15 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Thaumcraft</td>
-    <td>Wand vis dial, warp meter, runic shielding, hover harness and research notifications</td>
+    <td>Wand vis dial, warp meter, runic shielding, hover harness, and research notifications</td>
   </tr>
   <tr>
     <td>Thaumic Tinkerer</td>
-    <td>Dislocation focus box, Kami tool mode and soul hearts</td>
+    <td>Dislocation focus box, Kami tool mode, and soul hearts</td>
   </tr>
   <tr>
     <td>Tinkers' Construct</td>
-    <td>Its hearts, which move with the health bar, and a Belt Hotbar added by Dashboard</td>
+    <td>The hearts, which move with the health bar, and a Belt Hotbar added by Dashboard</td>
   </tr>
   <tr>
     <td>Waila</td>
@@ -153,15 +153,13 @@ because older versions may not work together yet.
   </tr>
   <tr>
     <td>Witchery</td>
-    <td>Blood meters, infusion energy, creature power, infused brew and bark belt charges</td>
+    <td>Blood meters, infusion energy, creature power, infused brew, and bark belt charges</td>
   </tr>
 </table>
 
-More mods are on the way.
-
-## Mods that add something
+## Mods with extra features
 
 - **Angelica:** more colors and moving text for your lines, with Angelica 2.2.53 or newer. See
   [Writing Lines](/info_text/writing_lines.md).
-- **AppleCore:** shows saturation and exhaustion on your food bar.
-- **Blood Magic, GregTech and Thaumcraft:** tags of their own, see [Every Tag](/info_text/every_tag.md).
+- **AppleCore:** saturation and exhaustion on your food bar.
+- **Blood Magic, GregTech, and Thaumcraft:** extra tags, see [Every Tag](/info_text/every_tag.md).

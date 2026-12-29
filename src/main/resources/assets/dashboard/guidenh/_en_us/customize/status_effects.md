@@ -12,13 +12,13 @@ navigation:
 
 # Status Effects
 
-Dashboard shows your potion effects on the screen, so you don't have to open your inventory to see how long they last.
-Like any element, you can move, resize or hide them in the HUD editor.
+Your potion effects are on the screen, so you don't have to open your inventory to see how long they last.
+You can move, resize, or hide the effects in the HUD editor, like any other element.
 
-To change how they look, open **Customize**, then **Status Effects**. The samples at the end of the section show every
-change right away.
+To change how the effects look, open **Customize**, then **Status Effects**. You see each change in the samples at the
+end of the section.
 
-## What is shown
+## Visible parts
 
 <table width="340" widths="110,230" cellpadding="4">
   <tr>
@@ -27,15 +27,15 @@ change right away.
   </tr>
   <tr>
     <td>Background, Icon, Name, Time</td>
-    <td>Turns each part on or off. At least the icon, name or time has to stay on.</td>
+    <td>Each part on or off. The icon, the name, or the time has to stay on.</td>
   </tr>
   <tr>
     <td>Permanent</td>
-    <td><strong>Hide</strong> leaves out effects that don't run out, like the ones from a beacon or your armor.</td>
+    <td>Set to <strong>Hide</strong> to leave out effects that don't run out, like from a beacon or your armor.</td>
   </tr>
   <tr>
     <td>Pulse</td>
-    <td>Makes an effect blink when it is almost over. You choose how many seconds before, or turn it off.</td>
+    <td>How many seconds before the end an effect starts to blink, or off</td>
   </tr>
 </table>
 
@@ -52,11 +52,11 @@ change right away.
   </tr>
   <tr>
     <td>Spacing</td>
-    <td>The space between two effects. Below 0 they overlap.</td>
+    <td>The space between two effects. Below 0, the effects overlap.</td>
   </tr>
   <tr>
     <td>Good First</td>
-    <td>Puts good effects before bad ones</td>
+    <td>Good effects before bad effects, on or off</td>
   </tr>
   <tr>
     <td>Sort</td>
@@ -79,7 +79,7 @@ The level is the II in Strength II.
   </tr>
   <tr>
     <td>Level</td>
-    <td>Shows it after the name, on the icon, or not at all</td>
+    <td>After the name, on the icon, or hidden</td>
   </tr>
   <tr>
     <td>Numbers</td>
@@ -87,13 +87,13 @@ The level is the II in Strength II.
   </tr>
   <tr>
     <td>Level I</td>
-    <td>Also shows level 1, which Minecraft leaves out</td>
+    <td>Level 1 too, on or off. Normal Minecraft leaves level 1 out.</td>
   </tr>
   <tr>
     <td>Position, Size, Level Outline</td>
-    <td>Only for a level on the icon: where it sits, how big it is, and a black outline</td>
+    <td>Only for a level on the icon: the place, the size, and a black outline</td>
   </tr>
 </table>
 
 > [!TIP]
-> Want them small and tidy? Turn off **Background**, **Name** and **Time**, and set **Level** to **On Icon**.
+> For small effects, turn off **Background**, **Name**, and **Time**, and set **Level** to **On Icon**.
