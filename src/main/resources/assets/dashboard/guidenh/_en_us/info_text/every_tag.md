@@ -15,13 +15,13 @@ navigation:
 
 # Every Tag
 
-All the values you can show with [Info Text](./info_text.md). Write them in braces, so `biome` becomes `{biome}`.
+You can use these values in [Info Text](./info_text.md). Write them in braces, so `biome` becomes `{biome}`.
 
 > [!TIP]
-> Looking for just one? The **Tags** list in the editor has a search box. <Color color="#FFAA00">Click</Color> a tag
-> there to add it to your line.
+> To search for a tag, open the **Tags** list in the editor. <Color color="#FFAA00">Click</Color> a tag there to add
+> the tag to your line.
 
-Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writing Lines](./writing_lines.md).
+Use tags that are `true` or `false` in ifs, like `{if raining}`. See [Writing Lines](./writing_lines.md).
 
 ## Position
 
@@ -101,15 +101,15 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>biome</code> <code>biome_id</code></td>
-    <td>The biome you are in, and its id</td>
+    <td>The biome you are in, and the id of the biome</td>
   </tr>
   <tr>
     <td><code>dimension</code> <code>dimension_id</code></td>
-    <td>The dimension you are in, and its id</td>
+    <td>The dimension you are in, and the id of the dimension</td>
   </tr>
   <tr>
     <td><code>difficulty</code> <code>difficulty_id</code></td>
-    <td>peaceful, easy, normal or hard, and the same as 0 to 3</td>
+    <td>peaceful, easy, normal, or hard, and the same as 0 to 3</td>
   </tr>
   <tr>
     <td><code>hardcore</code></td>
@@ -129,7 +129,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>total_light</code></td>
-    <td>How bright it is, from blocks or sky. Mobs can spawn when it is low.</td>
+    <td>The brighter of block light and the sky light right now. Mobs can spawn in low light.</td>
   </tr>
   <tr>
     <td><code>head_light</code> <code>head_sun_light</code> <code>head_total_light</code></td>
@@ -137,7 +137,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>weather</code></td>
-    <td>clear, rain or thunder</td>
+    <td>clear, rain, or thunder</td>
   </tr>
   <tr>
     <td><code>raining</code></td>
@@ -161,7 +161,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>biome_temperature</code></td>
-    <td>The biome's own temperature, without the cold of high places</td>
+    <td>The temperature of the biome, without the cold of high places</td>
   </tr>
   <tr>
     <td><code>rainfall</code></td>
@@ -186,7 +186,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>look_block_id</code></td>
-    <td>Its id, to use in icons</td>
+    <td>The id of the block, to use in icons</td>
   </tr>
   <tr>
     <td><code>look_name</code> <code>look_id</code></td>
@@ -194,7 +194,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>look_number_id</code></td>
-    <td>Its number id, 0 when none. It can differ between worlds.</td>
+    <td>The number id of the block, 0 when none. Number ids can differ between worlds.</td>
   </tr>
   <tr>
     <td><code>look_meta</code></td>
@@ -202,11 +202,11 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
   <tr>
     <td><code>look_distance</code></td>
-    <td>How far away it is, in blocks</td>
+    <td>The distance to the block or mob, in blocks</td>
   </tr>
   <tr>
     <td><code>look_light</code> <code>look_sky_light</code></td>
-    <td>Block light and sun light on the side you look at</td>
+    <td>Block light and sky light on the side you look at</td>
   </tr>
   <tr>
     <td><code>look_power</code></td>
@@ -222,7 +222,7 @@ Tags that are `true` or `false` are made for ifs, like `{if raining}`. See [Writ
   </tr>
 </table>
 
-Power from comparators is not counted, since the server keeps it to itself.
+Power from comparators isn't counted, because your game doesn't get that power from the server.
 
 ## Time
 
@@ -249,7 +249,7 @@ Power from comparators is not counted, since the server keeps it to itself.
   </tr>
   <tr>
     <td><code>is_day</code> <code>is_night</code></td>
-    <td><code>true</code> during the day or the night. Beds work at night.</td>
+    <td><code>true</code> during the day or the night. You can sleep in a bed at night.</td>
   </tr>
   <tr>
     <td><code>world_age</code></td>
@@ -296,7 +296,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>exhaustion</code></td>
-    <td>Uses up saturation as it fills. Needs AppleCore.</td>
+    <td>Your hidden exhaustion. When the exhaustion is full, you lose saturation or food. Needs AppleCore.</td>
   </tr>
   <tr>
     <td><code>air</code> <code>air_ticks</code></td>
@@ -336,7 +336,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>gamemode</code> <code>gamemode_id</code></td>
-    <td>Survival, Creative, Adventure or Spectator, and the same as 0 to 3. Spectator needs Et Futurum Requiem.</td>
+    <td>Survival, Creative, Adventure, or Spectator (with a mod like Et Futurum Requiem), and the same as 0 to 3</td>
   </tr>
   <tr>
     <td><code>username</code></td>
@@ -360,7 +360,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>invulnerable</code></td>
-    <td><code>true</code> while nothing can hurt you, like in creative</td>
+    <td><code>true</code> while you can't get hurt, like in creative</td>
   </tr>
   <tr>
     <td><code>alive</code></td>
@@ -377,7 +377,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>sneaking</code> <code>sprinting</code> <code>flying</code></td>
-    <td><code>true</code> while you sneak, sprint or fly</td>
+    <td><code>true</code> while you sneak, sprint, or fly</td>
   </tr>
   <tr>
     <td><code>on_ground</code> <code>in_water</code></td>
@@ -385,7 +385,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>riding</code> <code>riding_horse</code></td>
-    <td><code>true</code> while you ride anything, or a horse, donkey or mule</td>
+    <td><code>true</code> while you ride anything, or a horse, donkey, or mule</td>
   </tr>
   <tr>
     <td><code>mount_name</code></td>
@@ -393,7 +393,7 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>mount_health</code> <code>mount_max_health</code></td>
-    <td>Its health and the most it can have, 2 per heart</td>
+    <td>The health of your mount, and the most health of your mount, 2 per heart</td>
   </tr>
   <tr>
     <td><code>mount_speed</code></td>
@@ -418,15 +418,15 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>held_id</code></td>
-    <td>Its id, to use in icons</td>
+    <td>The id of the item, to use in icons</td>
   </tr>
   <tr>
     <td><code>held_number_id</code></td>
-    <td>Its number id, 0 when none. It can differ between worlds.</td>
+    <td>The number id of the item, 0 when none. Number ids can differ between worlds.</td>
   </tr>
   <tr>
     <td><code>held_meta</code></td>
-    <td>Its variant number (meta), or how much a tool is used</td>
+    <td>The variant number (meta), or how much a tool is used</td>
   </tr>
   <tr>
     <td><code>held_count</code> <code>held_total</code></td>
@@ -434,13 +434,13 @@ Use the time format for seconds, so `{play_time|time}` shows 1:02:05.
   </tr>
   <tr>
     <td><code>held_durability</code> <code>held_max_durability</code></td>
-    <td>Uses left on your tool, and the uses it has when new</td>
+    <td>Uses left on your tool, and the uses of a new tool</td>
   </tr>
 </table>
 
 ## Armor
 
-These are for the helmet. For the other pieces, start with `chestplate`, `leggings` or `boots` instead, like
+These are for the helmet. For the other pieces, start with `chestplate`, `leggings`, or `boots` instead, like
 `boots_name`.
 
 <table width="340" widths="155,185" cellpadding="4">
@@ -450,23 +450,23 @@ These are for the helmet. For the other pieces, start with `chestplate`, `leggin
   </tr>
   <tr>
     <td><code>helmet_name</code></td>
-    <td>Its name, empty when none</td>
+    <td>The name of the helmet, empty when none</td>
   </tr>
   <tr>
     <td><code>helmet_id</code></td>
-    <td>Its id, to use in icons</td>
+    <td>The id of the helmet, to use in icons</td>
   </tr>
   <tr>
     <td><code>helmet_number_id</code></td>
-    <td>Its number id, 0 when none. It can differ between worlds.</td>
+    <td>The number id of the helmet, 0 when none. Number ids can differ between worlds.</td>
   </tr>
   <tr>
     <td><code>helmet_meta</code></td>
-    <td>Its variant number (meta), or how much it is used</td>
+    <td>The variant number (meta), or how much the helmet is used</td>
   </tr>
   <tr>
     <td><code>helmet_durability</code> <code>helmet_max_durability</code></td>
-    <td>Uses left, and the uses it has when new</td>
+    <td>Uses left, and the uses of a new helmet</td>
   </tr>
 </table>
 
@@ -479,7 +479,7 @@ These are for the helmet. For the other pieces, start with `chestplate`, `leggin
   </tr>
   <tr>
     <td><code>free_slots</code></td>
-    <td>How many slots are empty in your inventory and hotbar together. 36 when you carry nothing, 0 when it is full.</td>
+    <td>Empty slots in your inventory and hotbar together. 36 when all slots are empty, 0 when all are full.</td>
   </tr>
   <tr>
     <td><code>hotbar_slot</code></td>
@@ -508,7 +508,7 @@ These are for the helmet. For the other pieces, start with `chestplate`, `leggin
   </tr>
   <tr>
     <td><code>speed_time</code> <code>speed_level</code></td>
-    <td>Seconds left and the level of one effect, by its name. 0 when you don't have it.</td>
+    <td>Seconds left and the level of one effect, by name. 0 when you don't have the effect.</td>
   </tr>
   <tr>
     <td><code>potion_1_time</code> <code>potion_1_level</code></td>
@@ -520,22 +520,23 @@ These are for the helmet. For the other pieces, start with `chestplate`, `leggin
   </tr>
   <tr>
     <td><code>effect_1_bad</code></td>
-    <td><code>true</code> when it is a bad effect, like Poison</td>
+    <td><code>true</code> when the first effect is bad, like Poison</td>
   </tr>
 </table>
 
 Use any of these names instead of speed: slowness, haste, mining_fatigue, strength, instant_health, instant_damage,
 jump_boost, nausea, regeneration, resistance, fire_resistance, water_breathing, invisibility, blindness, night_vision,
-hunger, weakness, poison, wither, health_boost, absorption and saturation.
+hunger, weakness, poison, wither, health_boost, absorption, and saturation.
 
-Effects from other mods work too. Their names in tags can differ from the ones you see in game. Some from Thaumcraft:
+Effects from other mods work too. Their names in tags can differ from the names you see in game, like these from
+Thaumcraft:
 
 - **Warp Ward:** `{warpward_time}`
 - **Flux Flu:** `{visexhaust_time}`
 - **Unnatural Hunger:** `{unhunger_time}`
 
-Don't know the name? Use the effect's id. Add a line with `{potion_ids}` and get the effect. If the line shows
-"Warp Ward (70)", your tag is `{potion_70_time}`.
+If you don't know the name, use the id of the effect. Add a line with `{potion_ids}` and get the effect. If you see
+"Warp Ward (70)" in the line, your tag is `{potion_70_time}`.
 
 ## Nearby players
 
@@ -573,7 +574,7 @@ Players who sneak are left out.
   </tr>
   <tr>
     <td><code>memory_used</code> <code>memory_max</code></td>
-    <td>Memory the game uses, and the most it may use, in MB</td>
+    <td>Memory the game uses, and the limit, in MB</td>
   </tr>
   <tr>
     <td><code>memory_allocated</code></td>
@@ -581,7 +582,7 @@ Players who sneak are left out.
   </tr>
   <tr>
     <td><code>entities</code> <code>entities_rendered</code></td>
-    <td>Mobs, items and players around you, and how many of them are drawn</td>
+    <td>Mobs, items, and players around you, and how many of them are drawn</td>
   </tr>
   <tr>
     <td><code>loaded_chunks</code></td>
@@ -599,7 +600,7 @@ Players who sneak are left out.
 
 ## Your server
 
-These work on every server:
+These tags work on every server:
 
 <table width="340" widths="155,185" cellpadding="4">
   <tr>
@@ -608,11 +609,11 @@ These work on every server:
   </tr>
   <tr>
     <td><code>server_name</code></td>
-    <td>Its name in your server list. In singleplayer, the world's name.</td>
+    <td>The name in your server list. In singleplayer, the world's name.</td>
   </tr>
   <tr>
     <td><code>server_address</code></td>
-    <td>Its address, empty in singleplayer</td>
+    <td>The address of the server, empty in singleplayer</td>
   </tr>
   <tr>
     <td><code>server_ip</code> <code>server_port</code></td>
@@ -634,8 +635,8 @@ These work on every server:
 
 ## Only with Dashboard on the server
 
-Your game doesn't know these values, only the server does. They work in singleplayer. On a server, they need Dashboard
-installed there too, and the owner can turn them off. If the server doesn't send a value, it shows `{?}`.
+Your game gets these values from the server. They work in singleplayer. When you play on a server, Dashboard has to be
+installed there too, and the owner can turn the values off. When your game doesn't get a value, you see `{?}`.
 
 <table width="340" widths="155,185" cellpadding="4">
   <tr>
@@ -660,11 +661,11 @@ installed there too, and the owner can turn them off. If the server doesn't send
   </tr>
   <tr>
     <td><code>server_tile_entities</code></td>
-    <td>Machines, chests and other blocks like that in your dimension</td>
+    <td>Machines, chests, and other blocks like that in your dimension</td>
   </tr>
   <tr>
     <td><code>server_memory_used</code> <code>server_memory_max</code></td>
-    <td>The server's memory, and the most it may use, in MB</td>
+    <td>Memory the server uses, and the limit, in MB</td>
   </tr>
   <tr>
     <td><code>server_uptime</code></td>
@@ -676,7 +677,7 @@ installed there too, and the owner can turn them off. If the server doesn't send
   </tr>
   <tr>
     <td><code>next_rain</code></td>
-    <td>The same for rain, but short, like 45s, 12m or 2h</td>
+    <td>The same for rain, but short, like 45s, 12m, or 2h</td>
   </tr>
   <tr>
     <td><code>slime_chunk</code></td>
@@ -688,11 +689,11 @@ installed there too, and the owner can turn them off. If the server doesn't send
   </tr>
 </table>
 
-Most servers keep their seed secret. Then `{seed}` and `{slime_chunk}` only work for ops.
+When you play on a server, `{seed}` and `{slime_chunk}` only work for ops, unless the owner shares the seed.
 
-## From other mods
+## Tags from other mods
 
-Some mods add tags of their own. They only work with that mod installed, in a version that has them.
+These tags only work when you have a version of that mod with the tags.
 
 <table width="340" widths="155,185" cellpadding="4">
   <tr>
@@ -705,11 +706,11 @@ Some mods add tags of their own. They only work with that mod installed, in a ve
   </tr>
   <tr>
     <td><code>bloodmagic:max_lp</code></td>
-    <td>The most LP it can hold, from your best Blood Orb</td>
+    <td>The most LP you can have, from your best Blood Orb</td>
   </tr>
   <tr>
     <td><code>gregtech:ore_chunk</code></td>
-    <td><code>true</code> in a chunk where GregTech places an ore vein</td>
+    <td><code>true</code> in a chunk where a GregTech ore vein is placed</td>
   </tr>
   <tr>
     <td><code>gregtech:new_ore_gen</code></td>
@@ -733,6 +734,6 @@ Some mods add tags of their own. They only work with that mod installed, in a ve
   </tr>
   <tr>
     <td><code>thaumcraft:warp_equipped</code></td>
-    <td>Warp from the item in your hand, your armor and your Baubles</td>
+    <td>Warp from the item in your hand, your armor, and your Baubles</td>
   </tr>
 </table>

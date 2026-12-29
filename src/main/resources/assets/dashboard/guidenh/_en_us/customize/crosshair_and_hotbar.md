@@ -16,15 +16,15 @@ Open **Customize**, then the **Crosshair** or **Hotbar** section.
 
 ## Crosshair
 
-- **Style:** <Color color="#FFAA00">click</Color> to go through more than 30 shapes. The preview shows each one on a few
-  different backgrounds.
-- **Size:** the small button next to it, from x1 to x5.
-- **Tinkers Crosshair:** only there with Tinkers' Construct. Its bows and other ranged weapons have a crosshair of their
-  own. Turn this off to always use yours.
+- **Style:** <Color color="#FFAA00">click</Color> to go through more than 30 shapes. In the preview, you see each shape
+  on a few different backgrounds.
+- **Size:** the small button next to **Style**, from x1 to x5.
+- **Tinkers Crosshair:** only there when Tinkers' Construct is installed. Bows and other ranged weapons from that mod
+  have a separate crosshair. Turn **Tinkers Crosshair** off to use your crosshair for them too.
 
 ## Hotbar
 
-Never look down to count slots again. Turn on **Slot Numbers** to see on each slot which key to press.
+Turn on **Slot Numbers** to see on each slot which key to press.
 
 <table width="340" widths="90,250" cellpadding="4">
   <tr>
@@ -33,15 +33,15 @@ Never look down to count slots again. Turn on **Slot Numbers** to see on each sl
   </tr>
   <tr>
     <td>Text</td>
-    <td><strong>Bound Key</strong> shows the key you set in Controls. <strong>Numbers</strong> always shows 1 to 9.</td>
+    <td><strong>Bound Key</strong> is the key you set in Controls. <strong>Numbers</strong> is 1 to 9.</td>
   </tr>
   <tr>
     <td>Position</td>
-    <td>Where in the slot it sits, like the top left or the middle</td>
+    <td>The place of the text in the slot, like the top left or the middle</td>
   </tr>
   <tr>
     <td>Size</td>
-    <td>How big it is</td>
+    <td>The size of the text</td>
   </tr>
   <tr>
     <td>Layer</td>
@@ -53,4 +53,4 @@ Never look down to count slots again. Turn on **Slot Numbers** to see on each sl
   </tr>
 </table>
 
-The small hotbar below the buttons shows how it will look.
+You see a preview in the small hotbar below the buttons.

@@ -13,23 +13,24 @@ navigation:
 
 # Your Own Images
 
-Put any picture on your screen: a crafting plan, a map, a photo of your cat.
+Put a picture on your screen, like a crafting plan, a map, or a photo of your cat.
 
-## Add a picture
+## Adding a picture
 
 1. Open your game folder, then the folder `config/dashboard/images`.
-2. Put your picture in there. It has to be a PNG file.
+2. Put a PNG file of your picture in that folder.
 3. Back in the game, press <Color color="#FFAA00">F3 + T</Color> and wait a moment.
 
-Your picture is now in the top left corner of your screen. Open the HUD editor to move, resize or hide it, like any
-other element. It has the same name as its file.
+Your picture is now in the top left corner of your screen. Open the HUD editor to move, resize, or hide the
+picture, like any other element. The element has the same name as the file.
 
 > [!NOTE]
-> Every new picture starts in that corner. If you add a few at once, they are on top of each other, so drag them apart.
+> New pictures start in that corner. If you add a few pictures at once, they are on top of each other, so drag them
+> apart.
 
-## Zoom in
+## Zooming in
 
-Big pictures are hard to read when they are small on your screen. Open the chat and move your mouse over the picture:
+To read a big picture, open the chat and move your mouse over the picture, then:
 
 <table width="340" widths="120,220" cellpadding="4">
   <tr>
@@ -50,15 +51,15 @@ Big pictures are hard to read when they are small on your screen. Open the chat 
   </tr>
 </table>
 
-This works in the HUD editor too. There, look around by dragging with the middle mouse button, because a normal drag
+The zoom works in the HUD editor too. There, look around by dragging with the middle mouse button, because a normal drag
 moves the element.
 
-## Hide them all at once
+## Hiding all pictures
 
-Handy for screenshots: bind **Show/Hide Pictures** in **Options > Controls**, under **Dashboard**. It has no key by
-default.
+To hide your pictures for a screenshot, bind **Show/Hide Pictures** in **Options > Controls**, under **Dashboard**. The
+action isn't bound to a key by default.
 
 ## More settings
 
-You can also make a picture see-through, or make it move. That takes a small settings file, which the
-[Texture Guide](https://github.com/GTNewHorizons/Dashboard/blob/master/docs/TextureGuide.md) on GitHub explains.
+You can also make a picture see-through or animated in a small settings file. The settings are in the
+[Texture Guide](https://github.com/GTNewHorizons/Dashboard/blob/master/docs/TextureGuide.md) on GitHub.

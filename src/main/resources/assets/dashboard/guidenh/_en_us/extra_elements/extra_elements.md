@@ -13,42 +13,42 @@ navigation:
 
 # Extra Elements
 
-Dashboard also adds elements of its own: your inventory, the items you pick up, the armor you wear and more.
+Dashboard also adds elements to the HUD: your inventory, the items you pick up, the armor you wear, and more.
 
-They are all hidden at first. To turn one on:
+The elements on this page are hidden at first. To turn an element on:
 
 1. Open the HUD editor and click **Elements** in the menu.
-2. Type its name in the search box.
-3. <Color color="#FFAA00">Right-click</Color> its row to show it.
+2. Type the name of the element in the search box.
+3. <Color color="#FFAA00">Right-click</Color> the row to show the element.
 
-Do the same again to hide it.
+Right-click the row again to hide the element.
 
-The keys shown here are your current ones. Change them in **Options > Controls**, under **Dashboard Editor**.
+The keys on this page are your keys from **Options > Controls**, under **Dashboard Editor**.
 
 ## Inventory
 
-See what you carry without opening your inventory. It shows your 27 inventory slots, without the hotbar.
+See your 27 inventory slots without opening your inventory. The hotbar isn't part of the element.
 
-Hold your mouse over it in the editor, then hold
+Move your mouse over the element in the editor, then hold
 <Color color="#FFAA00"><KeyBind id="key.dashboard.opacity_modifier" /></Color> and
-<Color color="#FFAA00">scroll</Color> to make its background more or less see-through.
+<Color color="#FFAA00">scroll</Color> to make the background more or less see-through.
 
 ## Item Pickups
 
-Shows what you just picked up, like "+12 Cobblestone". Pick up more of the same item, and the number goes up.
+See what you just picked up, like "+12 Cobblestone". When you pick up more of the same item, the number goes up.
 
-Each item shows for 3 seconds, then slides away. To change that, open the Dashboard config from the **Mods** menu on the
-main screen, and look under **Other**.
+Each item stays on the screen for 3 seconds, then slides away. To change the time, open the Dashboard config from the
+**Mods** menu on the main screen, and look under **Other**.
 
 ## Belt Hotbar
 
-Only there with Tinkers' Construct. It shows the items in your Traveller's Belt, so you know what you get before you
-swap. You can make its background see-through, just like the Inventory.
+Only there when Tinkers' Construct is installed. See the items in your Traveller's Belt, so you know what you get before
+you swap. You can make the background see-through, like the background of the Inventory.
 
 ## Armor
 
-Shows the armor you wear, and how much durability is left. It has its own page: [Armor](./armor.md).
+See the armor you wear, and how much durability is left. The settings are on the page [Armor](./armor.md).
 
 > [!TIP]
-> Want your own text or pictures too? See [Info Text](/info_text/info_text.md) and
+> To add text or pictures, see [Info Text](/info_text/info_text.md) and
 > [Your Own Images](/your_own_images.md).

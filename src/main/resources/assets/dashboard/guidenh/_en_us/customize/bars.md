@@ -16,23 +16,25 @@ navigation:
 
 # Bars
 
-Give your bars a new look, and see exactly how much health or food you have. Open **Customize**, then **Bars**.
+Give your bars a new look, and see your health or food as a number. Open **Customize**, then **Bars**.
 
-You can change health, armor, food, air, mount health, the experience bar, the horse jump bar and boss health.
+You can change health, armor, food, air, mount health, the experience bar, the horse jump bar, and boss health.
 
-## Pick a theme
+## Themes
 
 A theme is a new look for a bar. <Color color="#FFAA00">Click</Color> the button next to a bar to go through the themes.
-The preview shows you what each one looks like.
+You see each theme in the preview.
 
-To change all of them at once, use **All Bars** at the top. When your bars have different themes, it says **Mixed**.
+To change all bars at once, use **All Bars** at the top. When your bars have different themes, the text on the button is
+**Mixed**.
 
 > [!TIP]
-> **Show States** at the end of the section also shows the special looks of a bar, like when you are poisoned.
+> To see the special looks of a bar too, like when you are poisoned, click **Show States** at the end of the section.
 
 ## More settings
 
-Each bar has two small buttons after its theme. The first one opens **More settings**, the second one resets that bar.
+Each bar has two small buttons after the theme. The first button opens **More settings**, and the second button resets
+that bar.
 
 <table width="340" widths="110,230" cellpadding="4">
   <tr>
@@ -45,30 +47,31 @@ Each bar has two small buttons after its theme. The first one opens **More setti
   </tr>
   <tr>
     <td>Decorations</td>
-    <td>Shows or hides the extra art around the bar. Not every theme has it.</td>
+    <td>The extra art around the bar, on or off. Some themes don't have extra art.</td>
   </tr>
   <tr>
     <td>Number next to the bar</td>
-    <td>Shows the exact value</td>
+    <td>The value of the bar as a number, on or off</td>
   </tr>
   <tr>
     <td>Number style</td>
-    <td>How it is written: 13/20, 13 / 20, 13, 20 or 65%</td>
+    <td>How the number is written: 13/20, 13 / 20, 13, 20, or 65%</td>
   </tr>
   <tr>
     <td>Decimals</td>
-    <td>How exact it is, up to 2 decimals</td>
+    <td>The number of decimals, up to 2</td>
   </tr>
 </table>
 
-**Fill direction** and **Decorations** only work with a theme. With the Vanilla look, their buttons are gray.
+**Fill direction** and **Decorations** only work with a theme. When a bar has the Vanilla look, their buttons are
+gray.
 
 ## Numbers
 
-The experience bar and the horse jump bar have no number to turn on. Food has two: one for food and one for
-**saturation**, the hidden value that is used up before your food goes down.
+The experience bar and the horse jump bar don't have a number to turn on. The food bar has two numbers, one for food and
+one for **saturation**, the hidden value that is used up before your food goes down.
 
-Every number is an element of its own. Turn it on here, then move it wherever you like in the HUD editor.
+Each number is a separate element. Turn the number on here, then move the number in the HUD editor.
 
 > [!NOTE]
 > Bar themes and numbers belong to the layout you are on, so each [layout](/hud_editor/layouts.md) can look different.
